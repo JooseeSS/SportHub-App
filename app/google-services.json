@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502131448315",
+    "project_id": "futbolappiescamas",
+    "storage_bucket": "futbolappiescamas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502131448315:android:4796443ccb88917df0135e",
+        "android_client_info": {
+          "package_name": "com.example.futbolappfinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjxXAmzVNvzBYc9tTVD0nPlRrSyzrhkzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

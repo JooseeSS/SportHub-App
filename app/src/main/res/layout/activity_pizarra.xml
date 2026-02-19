@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#051014">
+
+    <LinearLayout
+        android:layout_width="80dp"
+        android:layout_height="match_parent"
+        android:background="#121C2B"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <Button
+            android:id="@+id/btnLimpiarPizarra"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#FF5252"
+            android:text="🗑️"
+            android:textSize="24sp"/>
+
+    </LinearLayout>
+
+    <com.example.futbolappfinal.DrawingView
+        android:id="@+id/drawingView"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="#2E7D32" /> </LinearLayout>
